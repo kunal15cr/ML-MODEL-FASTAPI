@@ -1,0 +1,32 @@
+[
+   {
+    "longitude": -122.23,
+    "latitude": 37.88,
+    "housing_median_age": 25,
+    "total_rooms": 850,
+    "total_bedrooms": 400,
+    "population": 350,
+    "households": 250,
+    "median_income": 8.3252
+},
+ {
+    "longitude": -122.23,
+    "latitude": 37.88,
+    "housing_median_age": 25,
+    "total_rooms": 850,
+    "total_bedrooms": 440,
+    "population": 350,
+    "households": 250,
+    "median_income": 5.3252
+},
+ {
+    "longitude": -162.23,
+    "latitude": 36.88,
+    "housing_median_age": 25,
+    "total_rooms": 850,
+    "total_bedrooms": 490,
+    "population": 350,
+    "households": 220,
+    "median_income": 12.3252
+}
+]
